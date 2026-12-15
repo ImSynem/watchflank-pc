@@ -1,33 +1,41 @@
 # Watchflank for PC
 
-**A free VALORANT tracker and AI match coach for Windows with no Overwolf and no ads.** See your team's rank, peak, RR, equipped skins and recent form in agent select, both teams through the match, a Hold or Toggle scoreboard overlay on one key, and replay-based AI match coaching with no OBS recording.
+![Watchflank for PC](https://watchflank.com/og-pc.jpg)
 
-### [Download for Windows](https://github.com/ImSynem/watchflank-pc/releases/latest) · [watchflank.com/pc](https://watchflank.com/pc)
+**Free VALORANT live tracker for Windows** with an F2 overlay, OBS Browser Source rank widget, Crosshair Compare and a replay-based AI match coach. No Overwolf, no ads, 14 languages.
 
-Version 0.1.12 public beta · 18.9 MB · Windows 11, 64-bit
+[Download for Windows (v0.1.26)](https://github.com/ImSynem/watchflank-pc/releases/latest) · [watchflank.com/pc](https://watchflank.com/pc) · [Crosshair Generator](https://watchflank.com/crosshair-generator) · [AI Coach](https://watchflank.com/ai-coach)
 
-## What's in 0.1.12
+Version 0.1.26 public beta · 20.9 MB · Windows 11, 64-bit
 
-- **AI match coach (3 free beta reviews).** Reads your downloaded VALORANT replay directly on your PC with no OBS recording and no video upload, delivering round-by-round coaching tied to verified replay events in under a minute.
-- **Live scoreboard in agent select and in the match.** Ranks, peaks, RR, recent form, K/D and headshot rate for your team in agent select, and both teams as soon as the match loads.
-- **Hold or Toggle overlay on one key.** Press or hold F2 (or any key you pick) to bring the scoreboard over the game.
-- **Equipped weapon skins.** See each player's equipped Vandal, Phantom or melee skin with its rarity.
-- **Look up any player.** Search any Riot ID (`Name#TAG`) from Friends to see their rank, peak, recent form and last three acts.
-- **Post-match share card.** One click turns any match into a PNG you can copy to clipboard or save.
-- **Profile, history and match detail.** Every past act, Vs your rank, weapons, players you keep meeting, full scoreboards with Rating/KAST/ADR, rounds, economy, duels and Kill map.
-- **Daily Store and Night Market.** Every offer with its rarity tier, plus on-demand skin preview videos with finishers and effects.
-- **Crosshairs library.** Filter ready-made crosshairs or save your own codes and copy in one click.
-- **Built-in updates and local privacy.** Watchflank notifies you when a new release is ready and clears all saved data (including match reviews) in one click from **Settings › Saved data**.
+## AI match coach · 3 free beta reviews
+
+Download a replay in VALORANT under **Career › Match History**. Watchflank reads the `.vrf` file on your PC. No OBS recording or video upload needed. You can close VALORANT and keep the Riot Client open.
+
+- **Start a review.** In 0.1.26, Coach scans for replays as soon as your match history loads. If one replay is ready, click **Turn on & review now**.
+- **See what happened.** Open **How the coach knows** to see the facts behind each point, checked against the replay or Riot's match record. Jump to the round on the Kill map.
+- **Take a goal into your next match.** Get a Range drill, track first-shot habits across reviews and see whether you reached your last goal. Coach writes reviews in all 14 app languages.
+
+## In agent select and in the match
+
+- **Live roster.** See ranks, peaks, RR, K/D, headshot %, recent form and scout tags. See who's queued together, with likely duos marked as inferred. The enemy team appears as soon as Riot shares it. Check equipped Vandal, Phantom or melee skins, including enemy skins once the match loads.
+- **F2 overlay.** Hold F2 for the scoreboard or choose **Toggle** to open and close it with a tap. Pick a custom key, size and position in **Settings › Overlay**.
+- **OBS rank widget.** Open **Settings › Overlay › Streamer widget (OBS)** and copy the local Browser Source URL into OBS. Show rank, RR, session record and win streak in Glass, Pill, Minimal or Bar style. The widget runs on `127.0.0.1`.
+
+## Between matches
+
+- **Crosshair Compare.** Browse ready-made and pro crosshairs, then compare two side by side. Open a code from the [Crosshair Generator](https://watchflank.com/crosshair-generator) via `watchflank://crosshair` or click **Paste from clipboard**. Watchflank never reads your clipboard automatically.
+- **Daily Store, Night Market and Wishlist.** Star skins to highlight them in your offers. Play preview videos with finishers and effects on demand, or share your offers as wide or vertical cards.
+- **Profile and Matches.** Compare your stats with players in your saved lobbies under **Vs your rank**. Filter your match history by map, agent or result to find a game.
+- **Match detail.** Check Rating, KAST and ADR, trace economy swings and see who won each matchup in **Duels**. Step through rounds on the **Kill map** or switch to **Heatmap** for the whole match.
+- **Friends and player lookup.** See who's in queue, check your record together or look up a player by Riot ID for rank, peak and recent form.
+- **Share cards.** Save a match, rank-up, clutch or coach review as a wide (1.91:1) or vertical (9:16) PNG.
 
 ## How it works
 
-Watchflank reads the local Riot Client running on your PC to ask Riot directly for the ranks, matches and store it shows, and reads downloaded replays locally on your PC when you ask for an AI match review.
+Watchflank reads the local Riot Client for ranks, matches and store offers. It doesn't read game memory, inject into or hook VALORANT, or send keys or clicks to VALORANT or the Riot Client.
 
-- No Overwolf and no ads.
-- No OBS recording and no video upload.
-- No game memory reads.
-- No injection and no hooks into VALORANT.
-- No keys or clicks sent to VALORANT or the Riot Client.
+Choose from 14 interface languages in **Settings › App**. Watchflank tells you when an update is ready. To remove saved matches, player notes and coach reviews in one click, go to **Settings › Saved data › Clear saved data**.
 
 ## Requirements
 
@@ -35,17 +43,28 @@ Watchflank reads the local Riot Client running on your PC to ask Riot directly f
 - Microsoft Edge WebView2 Runtime (built into Windows 11)
 
 <details>
-<summary>See a Windows SmartScreen prompt on first install?</summary>
+<summary>Windows shows “Unknown publisher” or a SmartScreen warning</summary>
 
-During the public beta, the `.exe` installer is unsigned, so Windows may show "Windows protected your PC". Click **More info**, then **Run anyway**. Future updates arrive directly through the in-app updater. If Windows Smart App Control is set to **On** in Windows Security, it can block unsigned beta installers until our Microsoft Store package ships.
+The public beta installer is unsigned. After verifying your download below, follow the prompt you see.
+
+- **Attachment Manager** may show “Unknown publisher”. Select **Run**.
+- **Microsoft Defender SmartScreen** may show “Windows protected your PC”. Select **More info**, then **Run anyway**.
+- **Smart App Control** can block unsigned installers without offering an exception for a single app. Check its status in **Windows Security › App & browser control › Smart App Control**.
+
 </details>
 
 ## Verify your download
 
-Each release lists the installer's SHA-256 in its notes and in `SHA256SUMS.txt`. In PowerShell:
+Open PowerShell in the folder where you saved the installer and run
 
 ```powershell
-Get-FileHash .\Watchflank_0.1.12_x64-setup.exe -Algorithm SHA256
+Get-FileHash -LiteralPath '.\Watchflank_0.1.26_x64-setup.exe' -Algorithm SHA256 | Select-Object -ExpandProperty Hash
+```
+
+Compare the result with the SHA-256 in [SHA256SUMS.txt](https://github.com/ImSynem/watchflank-pc/releases/download/v0.1.26/SHA256SUMS.txt) for version 0.1.26. Uppercase and lowercase letters are equivalent.
+
+```text
+c7c860aa4f640f8e5f3d7a303b0f106516e4aecf705ccd6744f8adf2fb61378e
 ```
 
 ## Feedback and bug reports
