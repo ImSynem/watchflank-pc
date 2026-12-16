@@ -6,7 +6,7 @@
 
 [Download for Windows (v0.1.27)](https://github.com/ImSynem/watchflank-pc/releases/latest) · [watchflank.com/pc](https://watchflank.com/pc) · [Crosshair Generator](https://watchflank.com/crosshair-generator) · [AI Coach](https://watchflank.com/ai-coach)
 
-Version 0.1.27 public beta · 21.0 MB · Windows 11, 64-bit
+Version 0.1.27 public beta · 21.0 MB · Windows 10 and 11, 64-bit
 
 ## AI match coach · 3 free beta reviews
 
@@ -39,8 +39,9 @@ Choose from 14 interface languages in **Settings › App**. Watchflank tells you
 
 ## Requirements
 
-- Windows 11, 64-bit
-- Microsoft Edge WebView2 Runtime (built into Windows 11)
+- Windows 10 and 11, 64-bit
+- Microsoft Edge WebView2 is built into Windows 11 and installed automatically during setup on Windows 10.
+- No separate Visual C++ download is needed.
 
 <details>
 <summary>Windows shows “Unknown publisher” or a SmartScreen warning</summary>
