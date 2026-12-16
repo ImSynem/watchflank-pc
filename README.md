@@ -4,15 +4,15 @@
 
 **Free VALORANT live tracker for Windows** with an F2 overlay, OBS Browser Source rank widget, Crosshair Compare and a replay-based AI match coach. No Overwolf, no ads, 14 languages.
 
-[Download for Windows (v0.1.26)](https://github.com/ImSynem/watchflank-pc/releases/latest) · [watchflank.com/pc](https://watchflank.com/pc) · [Crosshair Generator](https://watchflank.com/crosshair-generator) · [AI Coach](https://watchflank.com/ai-coach)
+[Download for Windows (v0.1.27)](https://github.com/ImSynem/watchflank-pc/releases/latest) · [watchflank.com/pc](https://watchflank.com/pc) · [Crosshair Generator](https://watchflank.com/crosshair-generator) · [AI Coach](https://watchflank.com/ai-coach)
 
-Version 0.1.26 public beta · 20.9 MB · Windows 11, 64-bit
+Version 0.1.27 public beta · 21.0 MB · Windows 11, 64-bit
 
 ## AI match coach · 3 free beta reviews
 
 Download a replay in VALORANT under **Career › Match History**. Watchflank reads the `.vrf` file on your PC. No OBS recording or video upload needed. You can close VALORANT and keep the Riot Client open.
 
-- **Start a review.** In 0.1.26, Coach scans for replays as soon as your match history loads. If one replay is ready, click **Turn on & review now**.
+- **Start a review.** In 0.1.27, Coach works on fresh Windows installs without a separate Visual C++ download. With VALORANT closed and the Riot Client open, your recent matches appear in seconds. If one replay is ready, click **Turn on & review now**.
 - **See what happened.** Open **How the coach knows** to see the facts behind each point, checked against the replay or Riot's match record. Jump to the round on the Kill map.
 - **Take a goal into your next match.** Get a Range drill, track first-shot habits across reviews and see whether you reached your last goal. Coach writes reviews in all 14 app languages.
 
@@ -58,13 +58,13 @@ The public beta installer is unsigned. After verifying your download below, foll
 Open PowerShell in the folder where you saved the installer and run
 
 ```powershell
-Get-FileHash -LiteralPath '.\Watchflank_0.1.26_x64-setup.exe' -Algorithm SHA256 | Select-Object -ExpandProperty Hash
+Get-FileHash -LiteralPath '.\Watchflank_0.1.27_x64-setup.exe' -Algorithm SHA256 | Select-Object -ExpandProperty Hash
 ```
 
-Compare the result with the SHA-256 in [SHA256SUMS.txt](https://github.com/ImSynem/watchflank-pc/releases/download/v0.1.26/SHA256SUMS.txt) for version 0.1.26. Uppercase and lowercase letters are equivalent.
+Compare the result with the SHA-256 in [SHA256SUMS.txt](https://github.com/ImSynem/watchflank-pc/releases/download/v0.1.27/SHA256SUMS.txt) for version 0.1.27. Uppercase and lowercase letters are equivalent.
 
 ```text
-c7c860aa4f640f8e5f3d7a303b0f106516e4aecf705ccd6744f8adf2fb61378e
+e0bb4320b2f3bbab2e2ad4a8744282f5b479cfcf326c054e1be1313362fcce9a
 ```
 
 ## Feedback and bug reports
