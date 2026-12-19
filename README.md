@@ -4,9 +4,9 @@
 
 **Free VALORANT live tracker for Windows** with an F2 overlay, OBS Browser Source rank widget, Crosshair Compare and a replay-based AI match coach. No Overwolf, no ads, 14 languages.
 
-[Download for Windows (v0.2.0)](https://github.com/ImSynem/watchflank-pc/releases/latest) · [watchflank.com/pc](https://watchflank.com/pc) · [Crosshair Generator](https://watchflank.com/crosshair-generator) · [AI Coach](https://watchflank.com/ai-coach)
+[Download for Windows (v0.2.1)](https://github.com/ImSynem/watchflank-pc/releases/latest) · [watchflank.com/pc](https://watchflank.com/pc) · [Crosshair Generator](https://watchflank.com/crosshair-generator) · [AI Coach](https://watchflank.com/ai-coach)
 
-Version 0.2.0 public beta · 21.5 MB · Windows 10 and 11, 64-bit
+Version 0.2.1 public beta · 21.6 MB · Windows 10 and 11, 64-bit
 
 ## AI match coach · 3 free beta reviews
 
@@ -59,13 +59,13 @@ The public beta installer is unsigned. After verifying your download below, foll
 Open PowerShell in the folder where you saved the installer and run
 
 ```powershell
-Get-FileHash -LiteralPath '.\Watchflank_0.2.0_x64-setup.exe' -Algorithm SHA256 | Select-Object -ExpandProperty Hash
+Get-FileHash -LiteralPath '.\Watchflank_0.2.1_x64-setup.exe' -Algorithm SHA256 | Select-Object -ExpandProperty Hash
 ```
 
-Compare the result with the SHA-256 in [SHA256SUMS.txt](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.0/SHA256SUMS.txt) for version 0.2.0. Uppercase and lowercase letters are equivalent.
+Compare the result with the SHA-256 in [SHA256SUMS.txt](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.1/SHA256SUMS.txt) for version 0.2.1. Uppercase and lowercase letters are equivalent.
 
 ```text
-c8bbfdc6537b86cf6e543aa6f89d6d2d1de84d8d31c3c2f0af349d870020ec3f
+fc4f0e356e2ca00484ca3e5b3a67362e99a2d50feb58d319f6ee72af54e05fef
 ```
 
 ## Feedback and bug reports
