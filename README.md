@@ -1,26 +1,39 @@
 # Watchflank for PC
 
+**[Download for Windows · v0.2.3 · 20.9 MB](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.3/Watchflank_0.2.3_x64-setup.exe)** · [Releases](https://github.com/ImSynem/watchflank-pc/releases/latest) · [Watchflank for PC](https://watchflank.com/pc/r/gh-readme)
+
+Windows 10 and 11, 64-bit · Public beta · 3 free AI Coach reviews
+
 ![Watchflank for PC](https://watchflank.com/og-pc.jpg)
 
 **Free VALORANT live tracker for Windows** with an F2 overlay, OBS Browser Source rank widget, Crosshair Compare and a replay-based AI match coach. No Overwolf, no ads, 14 languages.
 
-[Download for Windows (v0.2.3)](https://github.com/ImSynem/watchflank-pc/releases/latest) · [watchflank.com/pc](https://watchflank.com/pc) · [Crosshair Generator](https://watchflank.com/crosshair-generator) · [AI Coach](https://watchflank.com/ai-coach)
-
-Version 0.2.3 public beta · 20.9 MB · Windows 10 and 11, 64-bit
+[Crosshair Generator](https://watchflank.com/crosshair-generator) · [AI Coach](https://watchflank.com/ai-coach)
 
 ## AI match coach · 3 free beta reviews
 
-Download a replay in VALORANT under **Career › Match History**. Watchflank reads the `.vrf` file on your PC. No OBS recording or video upload needed. You can close VALORANT and keep the Riot Client open.
-
-- **Start a review.** Coach opens on one screen with your **Coach grade**, your **Top 3 RR leaks** ranked by rounds lost, your next-match focus and your matches. With VALORANT closed and the Riot Client open, your recent matches appear in seconds. If one replay is ready, click **Turn on & review now**.
+- **Start a review.** With the Riot Client open, Coach shows your most recent eligible match even if VALORANT is closed. Click **Turn on & review this match**.
+- **Download the replay.** If the replay isn’t on your PC yet, open **Career › Match History** in VALORANT and click **Download** on that match’s row. Watchflank reads the `.vrf` file and starts the review automatically. No OBS recording or video upload needed. You can close VALORANT and keep the Riot Client open.
+- **Read your review.** Once it’s ready, you’ll see your **Coach grade**, your **Top 3 RR leaks** ranked by rounds lost and one focus for your next match.
 - **See what happened.** Open **How the coach knows** to see the facts behind each point, checked against the replay or Riot's match record. Watch each point on a tactical replay of the round at 0.5×, 1× or 2×.
 - **Take a goal into your next match.** Get a **10 min practice** routine and a Range drill, track first-shot habits across reviews and see whether you reached your last goal. Coach writes reviews in all 14 app languages.
+
+![Coach review of a 13–9 win on Ascent with first-shot accuracy and advice for rounds 3, 9 and 17](https://watchflank.com/pc-shots/coach-review-1280.webp)
+
+<details>
+<summary>See the evidence behind the first-shot advice</summary>
+
+![How the coach knows expanded to show movement speed, the missed shot and the round 3 match record](https://watchflank.com/pc-shots/coach-proof-1280.webp)
+
+</details>
 
 ## In agent select and in the match
 
 - **Live roster.** See ranks, peaks, RR, K/D, headshot %, recent form and scout tags such as **Carry**, **Smurf?**, **Tilted?** and **One-trick**. See who's queued together, with likely duos marked as inferred. The enemy team appears as soon as Riot shares it. Check equipped Vandal, Phantom or melee skins, including enemy skins once the match loads.
 - **F2 overlay.** Hold F2 for the scoreboard or choose **Toggle** to open and close it with a tap. Pick a custom key, size and position in **Settings › Overlay**.
 - **OBS rank widget.** Open **Settings › Overlay › Streamer widget (OBS)** and copy the local Browser Source URL into OBS. Show rank, RR, session record and win streak in Glass, Pill, Minimal, Bar or Broadcast style. The widget runs on `127.0.0.1`.
+
+![F2 scoreboard showing both teams’ ranks, peaks, K/D, headshot rates and recent results](https://watchflank.com/pc-shots/overlay-1716.webp)
 
 ## Between matches
 
