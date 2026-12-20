@@ -1,6 +1,6 @@
 # Watchflank for PC
 
-**[Download for Windows · v0.2.4 · 21.0 MB](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.4/Watchflank_0.2.4_x64-setup.exe)** · [Releases](https://github.com/ImSynem/watchflank-pc/releases/latest) · [Watchflank for PC](https://watchflank.com/pc/r/gh-readme)
+**[Download for Windows · v0.2.5 · 21.1 MB](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.5/Watchflank_0.2.5_x64-setup.exe)** · [Releases](https://github.com/ImSynem/watchflank-pc/releases/latest) · [Watchflank for PC](https://watchflank.com/pc/r/gh-readme)
 
 Windows 10 and 11, 64-bit · Public beta · 3 free AI Coach reviews
 
@@ -13,7 +13,7 @@ Windows 10 and 11, 64-bit · Public beta · 3 free AI Coach reviews
 ## AI match coach · 3 free beta reviews
 
 - **Start a review.** Keep the Riot Client open, pick a recent match in Coach and click **Turn on & review this match**. If you already use Coach, click **Get my replays** once to allow automatic downloads.
-- **Get replays automatically.** With **Review my matches** on and your permission, Watchflank fetches the replay for each coached match through the Riot Client. VALORANT can stay closed. The replay stays on your PC. One click on **Clear saved data** removes the copies Watchflank downloaded.
+- **Replay Auto-Fetch.** With **Review my matches** on and your permission, Watchflank fetches the replay for each coached match through the Riot Client. VALORANT can stay closed. When Riot provides the file size, Coach shows download progress in MB. The replay stays on your PC. One click on **Clear saved data** removes the copies Watchflank downloaded.
 - **Read your review.** Once it’s ready, you’ll see your **Coach grade**, your **Top 3 RR leaks** ranked by rounds lost and one focus for your next match.
 - **See what happened.** Open **How the coach knows** to see the facts behind each point, checked against the replay or Riot's match record. Watch each point on a tactical replay of the round at 0.5×, 1× or 2×.
 - **Take a goal into your next match.** Get a **10 min practice** routine and a Range drill, track first-shot habits across reviews and see whether you reached your last goal. Coach writes reviews in all 14 app languages.
@@ -37,6 +37,7 @@ Windows 10 and 11, 64-bit · Public beta · 3 free AI Coach reviews
 
 ## Between matches
 
+- **Live after a match.** See the result, score and highlights like aces and clutches first. Coach highlights your next step in gold.
 - **Crosshair Compare.** Open a crosshair from the [Crosshair Generator](https://watchflank.com/crosshair-generator) to go straight to **Compare** in Watchflank. Pick a second crosshair to see them side by side. Both stay in view when you swap sides or save one. You can also click **Paste from clipboard**. Watchflank never reads your clipboard automatically.
 - **Daily Store, Night Market and Wishlist.** Star skins to highlight them in your offers. Play preview videos with finishers and effects on demand, or share your offers as wide or vertical cards.
 - **Profile and Matches.** Compare your stats with players in your saved lobbies under **Vs your rank**. Filter your match history by map, agent or result to find a game.
@@ -69,16 +70,16 @@ The public beta installer is unsigned. After verifying your download below, foll
 
 ## Verify your download
 
-The 0.2.4 installer is 21.0 MB (20,998,920 bytes). Open PowerShell in the folder where you saved the installer and run
+The 0.2.5 installer is 21.1 MB (21,134,342 bytes). Open PowerShell in the folder where you saved the installer and run
 
 ```powershell
-Get-FileHash -LiteralPath '.\Watchflank_0.2.4_x64-setup.exe' -Algorithm SHA256 | Select-Object -ExpandProperty Hash
+Get-FileHash -LiteralPath '.\Watchflank_0.2.5_x64-setup.exe' -Algorithm SHA256 | Select-Object -ExpandProperty Hash
 ```
 
-Compare the result with the SHA-256 in [SHA256SUMS.txt](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.4/SHA256SUMS.txt) for version 0.2.4. Uppercase and lowercase letters are equivalent.
+Compare the result with the SHA-256 in [SHA256SUMS.txt](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.5/SHA256SUMS.txt) for version 0.2.5. Uppercase and lowercase letters are equivalent.
 
 ```text
-419b4335fe15128671cae6bf2e9d1df15f59f9152a8384a2d443ab8022bdac3a
+5bb314d40654a5a719fa2124dbda4e6701b932992637a85ce729dd4dfd28b8fd
 ```
 
 ## Feedback and bug reports
