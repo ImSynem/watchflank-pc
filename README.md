@@ -12,7 +12,7 @@ Windows 10 and 11, 64-bit · Public beta · 3 free AI Coach reviews
 
 ## AI match coach · 3 free beta reviews
 
-- **Start a review.** On first launch, Live opens with your latest match Coach can review. Click **Review this match**, or keep the Riot Client open, pick a recent match in Coach and click **Turn on & review this match**. If you already use Coach, click **Get my replays** once to allow automatic downloads.
+- **Start a review.** Keep the Riot Client open. On first launch, Live opens with your latest match Coach can review: click **Review this match**, or pick a recent match in Coach and click **Turn on & review this match**. If you already use Coach, click **Get my replays** once to allow automatic downloads.
 - **Replay Auto-Fetch.** With **Review my matches** on and your permission, Watchflank fetches the replay for each coached match through the Riot Client. VALORANT can stay closed. When Riot provides the file size, Coach shows download progress in MB. The replay stays on your PC. One click on **Clear saved data** removes the copies Watchflank downloaded.
 - **Read your review.** Once it’s ready, you’ll see your **Coach grade**, your **Top 3 RR leaks** ranked by rounds lost and one focus for your next match.
 - **See what happened.** Open **How the coach knows** to see the facts behind each point, checked against the replay or Riot's match record. Watch each point on a tactical replay of the round at 0.5×, 1× or 2×.
