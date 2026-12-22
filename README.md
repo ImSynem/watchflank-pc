@@ -1,6 +1,6 @@
 # Watchflank for PC
 
-**[Download for Windows · v0.2.6 · 21.2 MB](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.6/Watchflank_0.2.6_x64-setup.exe)** · [Try a sample review](https://watchflank.com/coach/sample/) · [Releases](https://github.com/ImSynem/watchflank-pc/releases/latest) · [Watchflank for PC](https://watchflank.com/pc/r/gh-readme)
+**[Download for Windows · v0.2.7 · 21.3 MB](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.7/Watchflank_0.2.7_x64-setup.exe)** · [Try a sample review](https://watchflank.com/coach/sample/) · [Releases](https://github.com/ImSynem/watchflank-pc/releases/latest) · [Watchflank for PC](https://watchflank.com/pc/r/gh-readme)
 
 Windows 10 and 11, 64-bit · Public beta · 3 free AI Coach reviews
 
@@ -74,16 +74,16 @@ The public beta installer is unsigned. After verifying your download below, foll
 
 ## Verify your download
 
-The 0.2.6 installer is 21.2 MB (21,150,312 bytes). Open PowerShell in the folder where you saved the installer and run
+The 0.2.7 installer is 21.3 MB (21,294,078 bytes). Open PowerShell in the folder where you saved the installer and run
 
 ```powershell
-Get-FileHash -LiteralPath '.\Watchflank_0.2.6_x64-setup.exe' -Algorithm SHA256 | Select-Object -ExpandProperty Hash
+Get-FileHash -LiteralPath '.\Watchflank_0.2.7_x64-setup.exe' -Algorithm SHA256 | Select-Object -ExpandProperty Hash
 ```
 
-Compare the result with the SHA-256 in [SHA256SUMS.txt](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.6/SHA256SUMS.txt) for version 0.2.6. Uppercase and lowercase letters are equivalent.
+Compare the result with the SHA-256 in [SHA256SUMS.txt](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.7/SHA256SUMS.txt) for version 0.2.7. Uppercase and lowercase letters are equivalent.
 
 ```text
-a17d431193e49ba796ae747f01ad65edc7d3f4574b232208c5ef8ec0876ec5b9
+21ddd1e9240dad27f5bf63ff60396ac155a6cb35c0d877066e47aa98f947c3a1
 ```
 
 ## Feedback and bug reports
