@@ -4,6 +4,13 @@
 
 Windows 10 and 11, 64-bit · Public beta · 3 free AI Coach reviews
 
+**Install with Scoop**
+
+```powershell
+scoop bucket add watchflank https://github.com/ImSynem/watchflank-pc
+scoop install watchflank
+```
+
 ![Watchflank for PC](https://watchflank.com/og-pc.jpg)
 
 **Free VALORANT live tracker for Windows** with an F2 overlay, OBS Browser Source rank widget, Crosshair Compare and a replay-based AI match coach. No Overwolf, no ads, 14 languages.
