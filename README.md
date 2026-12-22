@@ -1,6 +1,6 @@
 # Watchflank for PC
 
-**[Download for Windows · v0.2.6 · 21.2 MB](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.6/Watchflank_0.2.6_x64-setup.exe)** · [Releases](https://github.com/ImSynem/watchflank-pc/releases/latest) · [Watchflank for PC](https://watchflank.com/pc/r/gh-readme)
+**[Download for Windows · v0.2.6 · 21.2 MB](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.6/Watchflank_0.2.6_x64-setup.exe)** · [Try a sample review](https://watchflank.com/coach/sample/) · [Releases](https://github.com/ImSynem/watchflank-pc/releases/latest) · [Watchflank for PC](https://watchflank.com/pc/r/gh-readme)
 
 Windows 10 and 11, 64-bit · Public beta · 3 free AI Coach reviews
 
@@ -18,14 +18,9 @@ Windows 10 and 11, 64-bit · Public beta · 3 free AI Coach reviews
 - **See what happened.** Open **How the coach knows** to see the facts behind each point, checked against the replay or Riot's match record. Watch each point on a tactical replay of the round at 0.5×, 1× or 2×.
 - **Take a goal into your next match.** Get a **10 min practice** routine and a Range drill, track first-shot habits across reviews and see whether you reached your last goal. Coach writes reviews in all 14 app languages.
 
-![Coach review of a 13–9 win on Ascent with first-shot accuracy and advice for rounds 3, 9 and 17](https://watchflank.com/pc-shots/coach-review-1280.webp)
+[![The Ascent review marks rounds 3, 9 and 17 on the map and timeline. Sova hit 14 of 24 first shots standing still and 3 of 23 while moving. Coach recommends stopping before firing.](https://watchflank.com/pc-shots/coach-review-025-1920.webp)](https://watchflank.com/coach/sample/)
 
-<details>
-<summary>See the evidence behind the first-shot advice</summary>
-
-![How the coach knows expanded to show movement speed, the missed shot and the round 3 match record](https://watchflank.com/pc-shots/coach-proof-1280.webp)
-
-</details>
+**[Try a sample review](https://watchflank.com/coach/sample/)**
 
 ## In agent select and in the match
 
@@ -44,6 +39,8 @@ Windows 10 and 11, 64-bit · Public beta · 3 free AI Coach reviews
 - **Match detail.** Check Rating, KAST and ADR, trace economy swings and see who won each matchup in **Duels**. Step through rounds on the **Kill map** or switch to **Heatmap** for the whole match.
 - **Friends and player lookup.** See who's in queue, check your record together or look up a player by Riot ID for rank, peak and recent form.
 - **Share cards.** Save a match, rank-up, clutch or coach review as a wide (1.91:1) or vertical (9:16) PNG.
+
+![A 13–9 win on Ascent earned 18 RR. Beside a 1v3 clutch and an ace, AI Coach shows Replay ready and a gold Review this match button.](https://watchflank.com/pc-shots/live-after-1920.webp)
 
 ## How it works
 
