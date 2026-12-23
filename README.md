@@ -1,8 +1,10 @@
 # Watchflank for PC
 
-**[Download for Windows · v0.2.7 · 21.3 MB](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.7/Watchflank_0.2.7_x64-setup.exe)** · [Try the playable 2D replay & sample review](https://watchflank.com/coach/sample/) · [Releases](https://github.com/ImSynem/watchflank-pc/releases/latest) · [Watchflank for PC](https://watchflank.com/pc/r/gh-readme)
+**[Download for Windows · v0.2.8 · 21.5 MB](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.8/Watchflank_0.2.8_x64-setup.exe)** · [Try the playable 2D replay & sample review](https://watchflank.com/coach/sample/) · [Releases](https://github.com/ImSynem/watchflank-pc/releases/latest) · [Watchflank for PC](https://watchflank.com/pc/r/gh-readme)
 
 Windows 10 and 11, 64-bit · Public beta · 3 free AI Coach reviews
+
+**[Free VALORANT Replay Check](https://watchflank.com/replay-check/)**: drop a `.vrf` replay in your browser for instant leaks, 2D round replay and one-click MP4 clips. Runs locally in WebAssembly with no upload or install.
 
 **Install with Scoop**
 
@@ -47,7 +49,7 @@ scoop install watchflank
 - **Friends and player lookup.** See who's in queue, check your record together or look up a player by Riot ID for rank, peak and recent form.
 - **Share cards.** Save a match, rank-up, clutch or coach review as a wide (1.91:1) or vertical (9:16) PNG.
 
-![A 13–9 win on Ascent earned 18 RR. Beside a 1v3 clutch and an ace, AI Coach shows Replay ready and a gold Review this match button.](https://watchflank.com/pc-shots/live-after-1920.webp)
+![A 13-9 win on Ascent earned 18 RR. Beside a 1v3 clutch and an ace, AI Coach shows Replay ready and a gold Review this match button.](https://watchflank.com/pc-shots/live-after-1920.webp)
 
 ## How it works
 
@@ -74,16 +76,16 @@ The public beta installer is unsigned. After verifying your download below, foll
 
 ## Verify your download
 
-The 0.2.7 installer is 21.3 MB (21,294,078 bytes). Open PowerShell in the folder where you saved the installer and run
+The 0.2.8 installer is 21.5 MB (21,514,603 bytes). Open PowerShell in the folder where you saved the installer and run
 
 ```powershell
-Get-FileHash -LiteralPath '.\Watchflank_0.2.7_x64-setup.exe' -Algorithm SHA256 | Select-Object -ExpandProperty Hash
+Get-FileHash -LiteralPath '.\Watchflank_0.2.8_x64-setup.exe' -Algorithm SHA256 | Select-Object -ExpandProperty Hash
 ```
 
-Compare the result with the SHA-256 in [SHA256SUMS.txt](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.7/SHA256SUMS.txt) for version 0.2.7. Uppercase and lowercase letters are equivalent.
+Compare the result with the SHA-256 in [SHA256SUMS.txt](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.8/SHA256SUMS.txt) for version 0.2.8. Uppercase and lowercase letters are equivalent.
 
 ```text
-21ddd1e9240dad27f5bf63ff60396ac155a6cb35c0d877066e47aa98f947c3a1
+97df6e3d096265f0542d907dcb78d57ab6e1760c86425a4244b7112c81172c37
 ```
 
 ## Feedback and bug reports
