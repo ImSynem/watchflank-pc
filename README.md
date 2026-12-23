@@ -58,7 +58,7 @@ Choose from 14 interface languages in **Settings › App**. Watchflank tells you
 ## Requirements
 
 - Windows 10 and 11, 64-bit
-- Microsoft Edge WebView2 is built into Windows 11 and installed automatically during setup on Windows 10.
+- Microsoft Edge WebView2 is built into Windows 11 and installed automatically by the Windows installer, or offered on first launch for Scoop installs.
 - No separate Visual C++ download is needed.
 
 <details>
