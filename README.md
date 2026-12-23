@@ -1,6 +1,6 @@
 # Watchflank for PC
 
-**[Download for Windows · v0.2.7 · 21.3 MB](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.7/Watchflank_0.2.7_x64-setup.exe)** · [Try a sample review](https://watchflank.com/coach/sample/) · [Releases](https://github.com/ImSynem/watchflank-pc/releases/latest) · [Watchflank for PC](https://watchflank.com/pc/r/gh-readme)
+**[Download for Windows · v0.2.7 · 21.3 MB](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.7/Watchflank_0.2.7_x64-setup.exe)** · [Try the playable 2D replay & sample review](https://watchflank.com/coach/sample/) · [Releases](https://github.com/ImSynem/watchflank-pc/releases/latest) · [Watchflank for PC](https://watchflank.com/pc/r/gh-readme)
 
 Windows 10 and 11, 64-bit · Public beta · 3 free AI Coach reviews
 
@@ -27,7 +27,7 @@ scoop install watchflank
 
 [![The Ascent review marks rounds 3, 9 and 17 on the map and timeline. Sova hit 14 of 24 first shots standing still and 3 of 23 while moving. Coach recommends stopping before firing.](https://watchflank.com/pc-shots/coach-review-025-1920.webp)](https://watchflank.com/coach/sample/)
 
-**[Try a sample review](https://watchflank.com/coach/sample/)**
+**[Play the interactive 2D replay & sample review in your browser](https://watchflank.com/coach/sample/)**
 
 ## In agent select and in the match
 
