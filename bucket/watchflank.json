@@ -1,6 +1,6 @@
 {
     "version": "0.2.8",
-    "description": "VALORANT rank tracker, match history and stream widget for Windows 10 and 11.",
+    "description": "Free VALORANT live tracker, F2 overlay, OBS rank widget, and replay-based AI match coach for Windows 10 and 11.",
     "homepage": "https://watchflank.com/pc",
     "license": {
         "identifier": "Proprietary",
@@ -8,6 +8,7 @@
     },
     "notes": [
         "Settings and saved matches are stored in '%LOCALAPPDATA%\\Watchflank'.",
+        "Scoop manages Watchflank updates; run 'scoop update watchflank' to upgrade.",
         "On a PC without Microsoft Edge WebView2, Watchflank offers Microsoft's installer the first time it opens."
     ],
     "architecture": {
