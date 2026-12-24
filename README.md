@@ -1,6 +1,6 @@
 # Watchflank for PC
 
-**[Download for Windows · v0.2.8 · 21.5 MB](https://watchflank.com/pc/r/gh-readme-dl)** · [Free Browser Replay Check](https://watchflank.com/replay-check/) · [Interactive 2D Coach Sample](https://watchflank.com/coach/sample/) · [Releases](https://github.com/ImSynem/watchflank-pc/releases/latest) · [Website](https://watchflank.com/pc/r/gh-readme)
+**[Download for Windows · v0.2.9 · 21.6 MB](https://watchflank.com/pc/r/gh-readme-dl)** · [Free Browser Replay Check](https://watchflank.com/replay-check/) · [Interactive 2D Coach Sample](https://watchflank.com/coach/sample/) · [Releases](https://github.com/ImSynem/watchflank-pc/releases/latest) · [Website](https://watchflank.com/pc/r/gh-readme)
 
 Windows 10 and 11, 64-bit · Free live tracker + 3 free AI Coach reviews · No Overwolf, no ads, 14 languages
 
@@ -20,7 +20,7 @@ Drop any `.vrf` replay into **[Watchflank Replay Check](https://watchflank.com/r
 
 ## Install
 
-- **Direct Windows installer (recommended):** [Download Watchflank 0.2.8 (21.5 MB)](https://watchflank.com/pc/r/gh-readme-dl) ([SHA256SUMS.txt](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.8/SHA256SUMS.txt))
+- **Direct Windows installer (recommended):** [Download Watchflank 0.2.9 (21.6 MB)](https://watchflank.com/pc/r/gh-readme-dl) ([SHA256SUMS.txt](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.9/SHA256SUMS.txt))
 - **Install with Scoop** (Scoop manages updates automatically):
 
 ```powershell
@@ -84,13 +84,13 @@ The public beta installer is unsigned. After verifying your download below, foll
 
 ## Verify your download
 
-The 0.2.8 installer is 21.5 MB (21,514,603 bytes). Open PowerShell in the folder where you saved the installer and run:
+The 0.2.9 installer is 21.6 MB (21,514,603 bytes). Open PowerShell in the folder where you saved the installer and run:
 
 ```powershell
-Get-FileHash -LiteralPath '.\Watchflank_0.2.8_x64-setup.exe' -Algorithm SHA256 | Select-Object -ExpandProperty Hash
+Get-FileHash -LiteralPath '.\Watchflank_0.2.9_x64-setup.exe' -Algorithm SHA256 | Select-Object -ExpandProperty Hash
 ```
 
-Compare the result with the SHA-256 in [SHA256SUMS.txt](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.8/SHA256SUMS.txt) for version 0.2.8 (uppercase and lowercase letters are equivalent):
+Compare the result with the SHA-256 in [SHA256SUMS.txt](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.9/SHA256SUMS.txt) for version 0.2.9 (uppercase and lowercase letters are equivalent):
 
 ```text
 97df6e3d096265f0542d907dcb78d57ab6e1760c86425a4244b7112c81172c37
